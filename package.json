@@ -165,7 +165,7 @@
 		"@typescript-eslint/parser": "^8.61.1",
 		"eslint": "^10.5.0",
 		"generator-code": "^1.11.18",
-		"glob": "^7.1.7",
+		"glob": "^14.0.6",
 		"mocha": "^11.7.6",
 		"typescript": "^4.4.3",
 		"vscode-test": "^1.6.1",
